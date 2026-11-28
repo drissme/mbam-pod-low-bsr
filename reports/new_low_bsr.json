@@ -1,45 +1,108 @@
 {
-  "generated_at": "2026-11-27T15:40:06.928519Z",
+  "generated_at": "2026-11-28T14:35:54.718127Z",
   "window_days": 7,
   "max_rank": 50,
   "new_only": true,
   "items": [
     {
-      "asin": "B07CY6K2FD",
-      "title": "I Paused My Game to Be Here - Funny Video Gamer Humor Joke for Men Women T-Shirt",
-      "link": "https://www.amazon.com/Paused-My-Game-Be-Here/dp/B07CY6K2FD/ref=zg_bs_g_9056987011_d_sccl_23/134-4751924-2781309",
+      "asin": "B07JR4NDKS",
+      "title": "Grunt Style American 1776 Shirts for Men - Mens Graphic T-Shirts Small-4XL | Short Sleeve Patriotic Shirts for Men and Americ",
+      "link": "https://www.amazon.com/Grunt-Style-T-Shirt-Color-X-Large/dp/B07JR4NDKS/ref=zg_bs_g_9056987011_d_sccl_2/131-0532766-2460742",
+      "current_rank": 2,
+      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
+      "days_seen": 1,
+      "first_seen": "2026-11-28T14:35:54.599749Z",
+      "keywords": [
+        "grunt",
+        "style",
+        "american",
+        "1776",
+        "shirts",
+        "mens",
+        "small",
+        "4xl",
+        "patriotic",
+        "americ"
+      ],
+      "idea_prompt": "Create an original, text-forward T-shirt design around: grunt, style, american, 1776, shirts, mens, small, 4xl, patriotic, americ. Use clear fonts and simple iconography. Avoid trademarks."
+    },
+    {
+      "asin": "B0CCS28Y2H",
+      "title": "RAISEVERN Unisex Summer T-Shirts Fake Abs Short Sleeve Graphic Tees Shirt",
+      "link": "https://www.amazon.com/RAISEVERN-Muscle-T-Shirt-Graphic-Festival/dp/B0CCS28Y2H/ref=zg_bs_g_9056987011_d_sccl_9/131-0532766-2460742",
+      "current_rank": 9,
+      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
+      "days_seen": 1,
+      "first_seen": "2026-11-28T14:35:54.599749Z",
+      "keywords": [
+        "raisevern",
+        "unisex",
+        "summer",
+        "shirts",
+        "fake",
+        "abs",
+        "tees"
+      ],
+      "idea_prompt": "Create an original, text-forward T-shirt design around: raisevern, unisex, summer, shirts, fake, abs, tees. Use clear fonts and simple iconography. Avoid trademarks."
+    },
+    {
+      "asin": "B0H4HP5FPP",
+      "title": "Official Olivia Rodrigo Pink Swing T-Shirt",
+      "link": "https://www.amazon.com/Official-Olivia-Rodrigo-Swing-T-Shirt/dp/B0H4HP5FPP/ref=zg_bs_g_9056987011_d_sccl_21/131-0532766-2460742",
+      "current_rank": 21,
+      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
+      "days_seen": 1,
+      "first_seen": "2026-11-28T14:35:54.599749Z",
+      "keywords": [
+        "olivia",
+        "rodrigo",
+        "pink",
+        "swing"
+      ],
+      "idea_prompt": "Create an original, text-forward T-shirt design around: olivia, rodrigo, pink, swing. Use clear fonts and simple iconography. Avoid trademarks."
+    },
+    {
+      "asin": "B00PKMIMF8",
+      "title": "Holiday Costume Tees - Fun and Funny Christmas Novelty Shirts Unisex T-Shirts for Men",
+      "link": "https://www.amazon.com/Costume-Novelty-Christmas-Holiday-T-shirt-Adult/dp/B00PKMIMF8/ref=zg_bs_g_9056987011_d_sccl_23/131-0532766-2460742",
       "current_rank": 23,
       "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
       "days_seen": 1,
-      "first_seen": "2026-11-27T15:40:06.824283Z",
+      "first_seen": "2026-11-28T14:35:54.599749Z",
       "keywords": [
-        "paused",
-        "game",
-        "here",
-        "video",
-        "gamer",
-        "humor",
-        "joke",
-        "women"
+        "holiday",
+        "costume",
+        "tees",
+        "fun",
+        "christmas",
+        "shirts",
+        "unisex"
       ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: paused, game, here, video, gamer, humor, joke, women. Use clear fonts and simple iconography. Avoid trademarks."
+      "idea_prompt": "Create an original, text-forward T-shirt design around: holiday, costume, tees, fun, christmas, shirts, unisex. Use clear fonts and simple iconography. Avoid trademarks."
     },
     {
-      "asin": "B07PGHW7SZ",
-      "title": "Nintendo Zelda Ocarina of Time Classic Logo Graphic T-Shirt T-Shirt",
-      "link": "https://www.amazon.com/Nintendo-Zelda-Ocarina-Classic-Graphic/dp/B07PGHW7SZ/ref=zg_bs_g_9056987011_d_sccl_28/134-4751924-2781309",
-      "current_rank": 28,
+      "asin": "B0BZ5WRKFD",
+      "title": "Introvert Cat Animal Rescue Pet Lover Apparel Rock Paper Scissors Hand Game Cute Paw Funny Cat T-Shirt",
+      "link": "https://www.amazon.com/Introvert-Animal-Rescue-Lover-Apparel/dp/B0BZ5WRKFD/ref=zg_bs_g_9056987011_d_sccl_27/131-0532766-2460742",
+      "current_rank": 27,
       "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
       "days_seen": 1,
-      "first_seen": "2026-11-27T15:40:06.824283Z",
+      "first_seen": "2026-11-28T14:35:54.599749Z",
       "keywords": [
-        "nintendo",
-        "zelda",
-        "ocarina",
-        "time",
-        "logo"
+        "introvert",
+        "cat",
+        "animal",
+        "rescue",
+        "pet",
+        "lover",
+        "rock",
+        "paper",
+        "scissors",
+        "hand",
+        "game",
+        "cute"
       ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: nintendo, zelda, ocarina, time, logo. Use clear fonts and simple iconography. Avoid trademarks."
+      "idea_prompt": "Create an original, text-forward T-shirt design around: introvert, cat, animal, rescue, pet, lover, rock, paper, scissors, hand, game, cute. Use clear fonts and simple iconography. Avoid trademarks."
     }
   ]
 }
