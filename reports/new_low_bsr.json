@@ -1,168 +1,26 @@
 {
-  "generated_at": "2026-11-29T14:36:49.872268Z",
+  "generated_at": "2026-11-30T17:30:00.894869Z",
   "window_days": 7,
   "max_rank": 50,
   "new_only": true,
   "items": [
     {
-      "asin": "B09ZJ94PDH",
-      "title": "Food Jokes - Foodie Snack Sayings Funny Food Lover T Shirt for Men | Funny T Shirts, Graphic Shirts for Men, Cool Food Short",
-      "link": "https://www.amazon.com/Synonym-Rolls-Grammar-Funny-Shirt/dp/B09ZJ94PDH/ref=zg_bs_g_9056987011_d_sccl_11/133-0621995-7993636",
-      "current_rank": 11,
+      "asin": "B0DBN56H54",
+      "title": "Pikachu Charmander Bulbasaur Squirtle Kanto Circle T-Shirt",
+      "link": "https://www.amazon.com/Pok%C3%A9mon-Pikachu-Charmander-Bulbasaur-Squirtle/dp/B0DBN56H54/ref=zg_bs_g_9056987011_d_sccl_6/137-1605746-6182856",
+      "current_rank": 6,
       "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
       "days_seen": 1,
-      "first_seen": "2026-11-29T14:36:49.750671Z",
+      "first_seen": "2026-11-30T17:30:00.771146Z",
       "keywords": [
-        "food",
-        "jokes",
-        "foodie",
-        "snack",
-        "sayings",
-        "lover",
-        "shirts"
+        "pikachu",
+        "charmander",
+        "bulbasaur",
+        "squirtle",
+        "kanto",
+        "circle"
       ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: food, jokes, foodie, snack, sayings, lover, shirts. Use clear fonts and simple iconography. Avoid trademarks."
-    },
-    {
-      "asin": "B0FX5ZW5S1",
-      "title": "Dungeon Crawler Carl The Desperado Club Sign Sci-Fi Book T-Shirt",
-      "link": "https://www.amazon.com/Dungeon-Crawler-Carl-Desperado-T-Shirt/dp/B0FX5ZW5S1/ref=zg_bs_g_9056987011_d_sccl_15/133-0621995-7993636",
-      "current_rank": 15,
-      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
-      "days_seen": 1,
-      "first_seen": "2026-11-29T14:36:49.750671Z",
-      "keywords": [
-        "dungeon",
-        "crawler",
-        "carl",
-        "desperado",
-        "club",
-        "sign",
-        "sci",
-        "book"
-      ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: dungeon, crawler, carl, desperado, club, sign, sci, book. Use clear fonts and simple iconography. Avoid trademarks."
-    },
-    {
-      "asin": "B0H6KN44DY",
-      "title": "One Piece Anime Straw Hat Crew Character Grid Elbaph Group T-Shirt",
-      "link": "https://www.amazon.com/One-Piece-Character-Elbaph-T-Shirt/dp/B0H6KN44DY/ref=zg_bs_g_9056987011_d_sccl_17/133-0621995-7993636",
-      "current_rank": 17,
-      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
-      "days_seen": 1,
-      "first_seen": "2026-11-29T14:36:49.750671Z",
-      "keywords": [
-        "one",
-        "piece",
-        "anime",
-        "straw",
-        "hat",
-        "crew",
-        "character",
-        "grid",
-        "elbaph",
-        "group"
-      ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: one, piece, anime, straw, hat, crew, character, grid, elbaph, group. Use clear fonts and simple iconography. Avoid trademarks."
-    },
-    {
-      "asin": "B0DP5ZZCJG",
-      "title": "Cat Dad T-Shirt Funny Easily Distracted By Cats Side Quests Tabletop Gaming Tee for Men Women Kids",
-      "link": "https://www.amazon.com/Cats-Side-Quest-Distracted-Tabletop/dp/B0DP5ZZCJG/ref=zg_bs_g_9056987011_d_sccl_19/133-0621995-7993636",
-      "current_rank": 19,
-      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
-      "days_seen": 1,
-      "first_seen": "2026-11-29T14:36:49.750671Z",
-      "keywords": [
-        "cat",
-        "dad",
-        "easily",
-        "distracted",
-        "cats",
-        "side",
-        "quests",
-        "tabletop",
-        "gaming",
-        "women"
-      ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: cat, dad, easily, distracted, cats, side, quests, tabletop, gaming, women. Use clear fonts and simple iconography. Avoid trademarks."
-    },
-    {
-      "asin": "B07QKPJ2PV",
-      "title": "Marvel The Amazing Spider-Man Vintage Comic Poster Graphic Tees T Shirts for Men and Women",
-      "link": "https://www.amazon.com/Marvel-Amazing-Spider-Man-Vintage-T-Shirt/dp/B07QKPJ2PV/ref=zg_bs_g_9056987011_d_sccl_23/133-0621995-7993636",
-      "current_rank": 23,
-      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
-      "days_seen": 1,
-      "first_seen": "2026-11-29T14:36:49.750671Z",
-      "keywords": [
-        "marvel",
-        "amazing",
-        "spider",
-        "man",
-        "comic",
-        "poster",
-        "tees",
-        "shirts",
-        "women"
-      ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: marvel, amazing, spider, man, comic, poster, tees, shirts, women. Use clear fonts and simple iconography. Avoid trademarks."
-    },
-    {
-      "asin": "B0B6ZCH543",
-      "title": "Eat Sleep Anime Gaming Repeat Kawaii Otaku Manga T-Shirt",
-      "link": "https://www.amazon.com/Anime-Gaming-Kawaii-Manga-T-Shirt/dp/B0B6ZCH543/ref=zg_bs_g_9056987011_d_sccl_26/133-0621995-7993636",
-      "current_rank": 26,
-      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
-      "days_seen": 1,
-      "first_seen": "2026-11-29T14:36:49.750671Z",
-      "keywords": [
-        "eat",
-        "sleep",
-        "anime",
-        "gaming",
-        "repeat",
-        "kawaii",
-        "otaku",
-        "manga"
-      ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: eat, sleep, anime, gaming, repeat, kawaii, otaku, manga. Use clear fonts and simple iconography. Avoid trademarks."
-    },
-    {
-      "asin": "B08LP5HPCX",
-      "title": "Breaking News: I Don't Care | Funny Sarcasm Joke Sarcastic Humor Graphic T-Shirt for Men Women",
-      "link": "https://www.amazon.com/Breaking-News-Sarcasm-Sarcastic-Graphic/dp/B08LP5HPCX/ref=zg_bs_g_9056987011_d_sccl_27/133-0621995-7993636",
-      "current_rank": 27,
-      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
-      "days_seen": 1,
-      "first_seen": "2026-11-29T14:36:49.750671Z",
-      "keywords": [
-        "breaking",
-        "news",
-        "don't",
-        "care",
-        "sarcasm",
-        "joke",
-        "sarcastic",
-        "humor",
-        "women"
-      ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: breaking, news, don't, care, sarcasm, joke, sarcastic, humor, women. Use clear fonts and simple iconography. Avoid trademarks."
-    },
-    {
-      "asin": "B0FPSLJG9L",
-      "title": "STRAIGHT UP - SOUTHERN - Men's T Shirt | Southern Casual Men's Graphic Tee |",
-      "link": "https://www.amazon.com/STRAIGHT-UP-SOUTHERN-Southern-Graphic/dp/B0FPSLJG9L/ref=zg_bs_g_9056987011_d_sccl_30/133-0621995-7993636",
-      "current_rank": 30,
-      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
-      "days_seen": 1,
-      "first_seen": "2026-11-29T14:36:49.750671Z",
-      "keywords": [
-        "straight",
-        "southern",
-        "casual"
-      ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: straight, southern, casual. Use clear fonts and simple iconography. Avoid trademarks."
+      "idea_prompt": "Create an original, text-forward T-shirt design around: pikachu, charmander, bulbasaur, squirtle, kanto, circle. Use clear fonts and simple iconography. Avoid trademarks."
     }
   ]
 }
