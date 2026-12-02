@@ -1,26 +1,62 @@
 {
-  "generated_at": "2026-11-30T17:30:00.894869Z",
+  "generated_at": "2026-12-02T00:30:09.960357Z",
   "window_days": 7,
   "max_rank": 50,
   "new_only": true,
   "items": [
     {
-      "asin": "B0DBN56H54",
-      "title": "Pikachu Charmander Bulbasaur Squirtle Kanto Circle T-Shirt",
-      "link": "https://www.amazon.com/Pok%C3%A9mon-Pikachu-Charmander-Bulbasaur-Squirtle/dp/B0DBN56H54/ref=zg_bs_g_9056987011_d_sccl_6/137-1605746-6182856",
-      "current_rank": 6,
+      "asin": "B0CL9FJXCJ",
+      "title": "uideazone Mens 3D Funny Graphic T Shirt Novelty Short Sleeve Costume Tees | Lightweight Breathable Fabric, Funny Pattern, No",
+      "link": "https://www.amazon.com/uideazone-Shirts-Muscle-Printed-Casual/dp/B0CL9FJXCJ/ref=zg_bs_g_9056987011_d_sccl_10/132-9191478-5861550",
+      "current_rank": 10,
       "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
       "days_seen": 1,
-      "first_seen": "2026-11-30T17:30:00.771146Z",
+      "first_seen": "2026-12-02T00:30:09.869608Z",
       "keywords": [
-        "pikachu",
-        "charmander",
-        "bulbasaur",
-        "squirtle",
-        "kanto",
-        "circle"
+        "uideazone",
+        "mens",
+        "costume",
+        "tees",
+        "breathable",
+        "fabric",
+        "pattern"
       ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: pikachu, charmander, bulbasaur, squirtle, kanto, circle. Use clear fonts and simple iconography. Avoid trademarks."
+      "idea_prompt": "Create an original, text-forward T-shirt design around: uideazone, mens, costume, tees, breathable, fabric, pattern. Use clear fonts and simple iconography. Avoid trademarks."
+    },
+    {
+      "asin": "B08NYSSMHZ",
+      "title": "Stop Staring At My Balls Funny Dirty Christmas Adult Humor T-Shirt Tee for Men Women",
+      "link": "https://www.amazon.com/Funny-Dirty-Christmas-Adult-Humor/dp/B08NYSSMHZ/ref=zg_bs_g_9056987011_d_sccl_26/132-9191478-5861550",
+      "current_rank": 26,
+      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
+      "days_seen": 1,
+      "first_seen": "2026-12-02T00:30:09.869608Z",
+      "keywords": [
+        "stop",
+        "staring",
+        "balls",
+        "dirty",
+        "christmas",
+        "humor",
+        "women"
+      ],
+      "idea_prompt": "Create an original, text-forward T-shirt design around: stop, staring, balls, dirty, christmas, humor, women. Use clear fonts and simple iconography. Avoid trademarks."
+    },
+    {
+      "asin": "B0CMJNJ2TZ",
+      "title": "Snoopy & Woodstock Riding Bike T-Shirt",
+      "link": "https://www.amazon.com/Peanuts-Snoopy-Woodstock-Riding-T-Shirt/dp/B0CMJNJ2TZ/ref=zg_bs_g_9056987011_d_sccl_30/132-9191478-5861550",
+      "current_rank": 30,
+      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
+      "days_seen": 1,
+      "first_seen": "2026-12-02T00:30:09.869608Z",
+      "keywords": [
+        "snoopy",
+        "woodstock",
+        "riding",
+        "bike"
+      ],
+      "idea_prompt": "Create an original, text-forward T-shirt design around: snoopy, woodstock, riding, bike. Use clear fonts and simple iconography. Avoid trademarks."
     }
   ]
 }
