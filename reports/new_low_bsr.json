@@ -1,26 +1,78 @@
 {
-  "generated_at": "2026-12-03T05:41:13.712524Z",
+  "generated_at": "2026-12-04T06:24:51.647592Z",
   "window_days": 7,
   "max_rank": 50,
   "new_only": true,
   "items": [
     {
-      "asin": "B0HMFK4VH4",
-      "title": "The Grinch Merry Merry Holiday Christmas Officially Licensed T-Shirt",
-      "link": "https://www.amazon.com/Holiday-Christmas-Officially-Licensed-T-Shirt/dp/B0HMFK4VH4/ref=zg_bs_g_9056987011_d_sccl_10/130-6339815-1962319",
-      "current_rank": 10,
+      "asin": "B07JNF2JL9",
+      "title": "I Do It for the Hos - Santa Graphic Funny Christmas T Shirt for Men | Funny T Shirts, Christmas Shirts for Men, Cool Adult Hu",
+      "link": "https://www.amazon.com/Do-Hos-Graphic-Christmas-Novelty/dp/B07JNF2JL9/ref=zg_bs_g_9056987011_d_sccl_15/135-3499638-8760508",
+      "current_rank": 15,
       "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
       "days_seen": 1,
-      "first_seen": "2026-12-03T05:41:13.607673Z",
+      "first_seen": "2026-12-04T06:24:51.564246Z",
       "keywords": [
-        "grinch",
-        "merry",
-        "holiday",
+        "hos",
+        "santa",
         "christmas",
-        "officially",
-        "licensed"
+        "shirts"
       ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: grinch, merry, holiday, christmas, officially, licensed. Use clear fonts and simple iconography. Avoid trademarks."
+      "idea_prompt": "Create an original, text-forward T-shirt design around: hos, santa, christmas, shirts. Use clear fonts and simple iconography. Avoid trademarks."
+    },
+    {
+      "asin": "B00PKMIR76",
+      "title": "Holiday Costume Tees - Fun and Funny Christmas Novelty Shirts Unisex T-Shirts for Men",
+      "link": "https://www.amazon.com/Costume-Novelty-Christmas-Holiday-T-shirt-Adult/dp/B00PKMIR76/ref=zg_bs_g_9056987011_d_sccl_20/135-3499638-8760508",
+      "current_rank": 20,
+      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
+      "days_seen": 1,
+      "first_seen": "2026-12-04T06:24:51.564246Z",
+      "keywords": [
+        "holiday",
+        "costume",
+        "tees",
+        "fun",
+        "christmas",
+        "shirts",
+        "unisex"
+      ],
+      "idea_prompt": "Create an original, text-forward T-shirt design around: holiday, costume, tees, fun, christmas, shirts, unisex. Use clear fonts and simple iconography. Avoid trademarks."
+    },
+    {
+      "asin": "B0FTTGJRX1",
+      "title": "Bioworld The Grinch Smiling Men's T-Shirt, Black",
+      "link": "https://www.amazon.com/Bioworld-Grinch-Smiling-Sleeve-T-Shirt-Large/dp/B0FTTGJRX1/ref=zg_bs_g_9056987011_d_sccl_27/135-3499638-8760508",
+      "current_rank": 27,
+      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
+      "days_seen": 1,
+      "first_seen": "2026-12-04T06:24:51.564246Z",
+      "keywords": [
+        "bioworld",
+        "grinch",
+        "smiling",
+        "black"
+      ],
+      "idea_prompt": "Create an original, text-forward T-shirt design around: bioworld, grinch, smiling, black. Use clear fonts and simple iconography. Avoid trademarks."
+    },
+    {
+      "asin": "B0DKJKTVTS",
+      "title": "Red and White Christmas Candy Cane Santa Lights Christmas T-Shirt",
+      "link": "https://www.amazon.com/Christmas-Candy-Cane-Santa-T-Shirt/dp/B0DKJKTVTS/ref=zg_bs_g_9056987011_d_sccl_29/135-3499638-8760508",
+      "current_rank": 29,
+      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
+      "days_seen": 1,
+      "first_seen": "2026-12-04T06:24:51.564246Z",
+      "keywords": [
+        "red",
+        "white",
+        "christmas",
+        "candy",
+        "cane",
+        "santa",
+        "lights"
+      ],
+      "idea_prompt": "Create an original, text-forward T-shirt design around: red, white, christmas, candy, cane, santa, lights. Use clear fonts and simple iconography. Avoid trademarks."
     }
   ]
 }
