@@ -1,17 +1,36 @@
 {
-  "generated_at": "2026-12-06T14:44:32.676002Z",
+  "generated_at": "2026-12-07T17:38:18.508937Z",
   "window_days": 7,
   "max_rank": 50,
   "new_only": true,
   "items": [
     {
-      "asin": "B0DPT6M996",
-      "title": "Bioworld The Grinch Face Adult T-Shirt",
-      "link": "https://www.amazon.com/Seuss-Grinch-Unisex-T-Shirt-Medium-Green/dp/B0DPT6M996/ref=zg_bs_g_9056987011_d_sccl_15/140-0857387-4135514",
-      "current_rank": 15,
+      "asin": "B01IT0Q8AS",
+      "title": "uideazone Mens 3D Funny Graphic T Shirt Novelty Short Sleeve Costume Tees | Lightweight Breathable Fabric, Funny Pattern, No",
+      "link": "https://www.amazon.com/uideazone-Lightweight-Breathable-Gatherings-Activities/dp/B01IT0Q8AS/ref=zg_bs_g_9056987011_d_sccl_9/147-2135565-6982726",
+      "current_rank": 9,
       "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
       "days_seen": 1,
-      "first_seen": "2026-12-06T14:44:32.598062Z",
+      "first_seen": "2026-12-07T17:38:18.406514Z",
+      "keywords": [
+        "uideazone",
+        "mens",
+        "costume",
+        "tees",
+        "breathable",
+        "fabric",
+        "pattern"
+      ],
+      "idea_prompt": "Create an original, text-forward T-shirt design around: uideazone, mens, costume, tees, breathable, fabric, pattern. Use clear fonts and simple iconography. Avoid trademarks."
+    },
+    {
+      "asin": "B0DPT5X16H",
+      "title": "Bioworld The Grinch Face Adult T-Shirt",
+      "link": "https://www.amazon.com/Seuss-Grinch-Unisex-T-Shirt-X-Large/dp/B0DPT5X16H/ref=zg_bs_g_9056987011_d_sccl_14/147-2135565-6982726",
+      "current_rank": 14,
+      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
+      "days_seen": 1,
+      "first_seen": "2026-12-07T17:38:18.406514Z",
       "keywords": [
         "bioworld",
         "grinch",
@@ -20,52 +39,13 @@
       "idea_prompt": "Create an original, text-forward T-shirt design around: bioworld, grinch, face. Use clear fonts and simple iconography. Avoid trademarks."
     },
     {
-      "asin": "B0BKX5CTP9",
-      "title": "Funny Due to Inflation Ugly Christmas Sweaters for Men Women T-Shirt",
-      "link": "https://www.amazon.com/Funny-Inflation-Ugly-Christmas-Sweaters/dp/B0BKX5CTP9/ref=zg_bs_g_9056987011_d_sccl_20/140-0857387-4135514",
-      "current_rank": 20,
-      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
-      "days_seen": 1,
-      "first_seen": "2026-12-06T14:44:32.598062Z",
-      "keywords": [
-        "due",
-        "inflation",
-        "ugly",
-        "christmas",
-        "sweaters",
-        "women"
-      ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: due, inflation, ugly, christmas, sweaters, women. Use clear fonts and simple iconography. Avoid trademarks."
-    },
-    {
-      "asin": "B08LP5HPCX",
-      "title": "Breaking News: I Don't Care | Funny Sarcasm Joke Sarcastic Humor Graphic T-Shirt for Men Women",
-      "link": "https://www.amazon.com/Breaking-News-Sarcasm-Sarcastic-Graphic/dp/B08LP5HPCX/ref=zg_bs_g_9056987011_d_sccl_24/140-0857387-4135514",
-      "current_rank": 24,
-      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
-      "days_seen": 1,
-      "first_seen": "2026-12-06T14:44:32.598062Z",
-      "keywords": [
-        "breaking",
-        "news",
-        "don't",
-        "care",
-        "sarcasm",
-        "joke",
-        "sarcastic",
-        "humor",
-        "women"
-      ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: breaking, news, don't, care, sarcasm, joke, sarcastic, humor, women. Use clear fonts and simple iconography. Avoid trademarks."
-    },
-    {
-      "asin": "B0D926Q3G7",
+      "asin": "B0D926BFPK",
       "title": "RAISEVERN Unisex Summer T-Shirts Fake Abs Short Sleeve Graphic Tees Shirt",
-      "link": "https://www.amazon.com/RAISEVERN-Christmas-T-Shirt-Two-Pieces-Graphic/dp/B0D926Q3G7/ref=zg_bs_g_9056987011_d_sccl_25/140-0857387-4135514",
-      "current_rank": 25,
+      "link": "https://www.amazon.com/RAISEVERN-Christmas-T-Shirt-Two-Pieces-Graphic/dp/B0D926BFPK/ref=zg_bs_g_9056987011_d_sccl_26/147-2135565-6982726",
+      "current_rank": 26,
       "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
       "days_seen": 1,
-      "first_seen": "2026-12-06T14:44:32.598062Z",
+      "first_seen": "2026-12-07T17:38:18.406514Z",
       "keywords": [
         "raisevern",
         "unisex",
@@ -78,43 +58,61 @@
       "idea_prompt": "Create an original, text-forward T-shirt design around: raisevern, unisex, summer, shirts, fake, abs, tees. Use clear fonts and simple iconography. Avoid trademarks."
     },
     {
-      "asin": "B0H82S5H55",
-      "title": "Custom T Shirts Add Your Text Customized Shirt for Men & Women Personalized Cotton Tee with Front & Back Print",
-      "link": "https://www.amazon.com/Custom-Shirts-Customized-Personalized-Print-Black/dp/B0H82S5H55/ref=zg_bs_g_9056987011_d_sccl_26/140-0857387-4135514",
-      "current_rank": 26,
+      "asin": "B0CMJTTNXD",
+      "title": "Feelin Good Tees Christmas Snowflake Novelty Xmas Graphic T-Shirt",
+      "link": "https://www.amazon.com/Christmas-Festival-Tees-T-Shirts-Classic/dp/B0CMJTTNXD/ref=zg_bs_g_9056987011_d_sccl_28/147-2135565-6982726",
+      "current_rank": 28,
       "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
       "days_seen": 1,
-      "first_seen": "2026-12-06T14:44:32.598062Z",
+      "first_seen": "2026-12-07T17:38:18.406514Z",
       "keywords": [
-        "custom",
-        "shirts",
-        "add",
-        "your",
-        "text",
-        "customized",
-        "women",
-        "personalized",
-        "cotton",
-        "front",
-        "back",
-        "print"
+        "feelin",
+        "good",
+        "tees",
+        "christmas",
+        "snowflake",
+        "xmas"
       ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: custom, shirts, add, your, text, customized, women, personalized, cotton, front, back, print. Use clear fonts and simple iconography. Avoid trademarks."
+      "idea_prompt": "Create an original, text-forward T-shirt design around: feelin, good, tees, christmas, snowflake, xmas. Use clear fonts and simple iconography. Avoid trademarks."
     },
     {
-      "asin": "B0C345S2WB",
-      "title": "Peanuts - Peanuts Christmas Group T-Shirt",
-      "link": "https://www.amazon.com/Peanuts-Christmas-Group-T-Shirt/dp/B0C345S2WB/ref=zg_bs_g_9056987011_d_sccl_30/140-0857387-4135514",
+      "asin": "B0HKBCP1PN",
+      "title": "Marvel Comics Retro Classic Doom '62 Doctor Victor Von Doom T-Shirt",
+      "link": "https://www.amazon.com/Marvel-Comics-Classic-Doctor-T-Shirt/dp/B0HKBCP1PN/ref=zg_bs_g_9056987011_d_sccl_29/147-2135565-6982726",
+      "current_rank": 29,
+      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
+      "days_seen": 1,
+      "first_seen": "2026-12-07T17:38:18.406514Z",
+      "keywords": [
+        "marvel",
+        "comics",
+        "doom",
+        "'62",
+        "doctor",
+        "victor",
+        "von"
+      ],
+      "idea_prompt": "Create an original, text-forward T-shirt design around: marvel, comics, doom, '62, doctor, victor, von. Use clear fonts and simple iconography. Avoid trademarks."
+    },
+    {
+      "asin": "B08K861XCX",
+      "title": "That's a Horrible Idea What Time T-Shirt Funny Tee | Funny Sarcastic Graphic Tee for Men Women, Novelty Gift Shirt",
+      "link": "https://www.amazon.com/Horrible-T-Shirt-Sarcastic-Drinking-Heather/dp/B08K861XCX/ref=zg_bs_g_9056987011_d_sccl_30/147-2135565-6982726",
       "current_rank": 30,
       "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
       "days_seen": 1,
-      "first_seen": "2026-12-06T14:44:32.598062Z",
+      "first_seen": "2026-12-07T17:38:18.406514Z",
       "keywords": [
-        "peanuts",
-        "christmas",
-        "group"
+        "that's",
+        "horrible",
+        "idea",
+        "what",
+        "time",
+        "sarcastic",
+        "women",
+        "gift"
       ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: peanuts, christmas, group. Use clear fonts and simple iconography. Avoid trademarks."
+      "idea_prompt": "Create an original, text-forward T-shirt design around: that's, horrible, idea, what, time, sarcastic, women, gift. Use clear fonts and simple iconography. Avoid trademarks."
     }
   ]
 }
