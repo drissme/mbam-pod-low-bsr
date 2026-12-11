@@ -1,45 +1,42 @@
 {
-  "generated_at": "2026-12-10T21:27:35.683647Z",
+  "generated_at": "2026-12-11T22:29:24.764360Z",
   "window_days": 7,
   "max_rank": 50,
   "new_only": true,
   "items": [
     {
-      "asin": "B07PDNJ6ZN",
-      "title": "Feelin Good Tees Christmas Snowflake Novelty Xmas Graphic T-Shirt",
-      "link": "https://www.amazon.com/Naughty-Christmas-Festival-Tees-T-Shirts/dp/B07PDNJ6ZN/ref=zg_bs_g_9056987011_d_sccl_17/130-7185549-9403022",
-      "current_rank": 17,
+      "asin": "B0777V18Q9",
+      "title": "Jolliest Bunch of A-Holes - Graphic Funny Christmas T Shirt for Men | Funny T Shirts, Christmas Shirts for Men, Cool Movie Sh",
+      "link": "https://www.amazon.com/Mens-Jolliest-Bunch-Holes-Funny/dp/B0777V18Q9/ref=zg_bs_g_9056987011_d_sccl_25/140-7874686-8648731",
+      "current_rank": 25,
       "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
       "days_seen": 1,
-      "first_seen": "2026-12-10T21:27:35.562224Z",
+      "first_seen": "2026-12-11T22:29:24.661579Z",
       "keywords": [
-        "feelin",
-        "good",
-        "tees",
+        "jolliest",
+        "bunch",
+        "holes",
         "christmas",
-        "snowflake",
-        "xmas"
+        "shirts",
+        "movie"
       ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: feelin, good, tees, christmas, snowflake, xmas. Use clear fonts and simple iconography. Avoid trademarks."
+      "idea_prompt": "Create an original, text-forward T-shirt design around: jolliest, bunch, holes, christmas, shirts, movie. Use clear fonts and simple iconography. Avoid trademarks."
     },
     {
-      "asin": "B0DKGB31L5",
-      "title": "Christmas Gamer Boys Video Game Santa Xmas T-Shirt",
-      "link": "https://www.amazon.com/Christmas-Gamer-Video-Santa-T-Shirt/dp/B0DKGB31L5/ref=zg_bs_g_9056987011_d_sccl_29/130-7185549-9403022",
-      "current_rank": 29,
+      "asin": "B07PLV2894",
+      "title": "Dr. Seuss Grinch Hugs Christmas Short Sleeve T-shirt",
+      "link": "https://www.amazon.com/Dr-Seuss-Grinch-Christmas-T-shirt/dp/B07PLV2894/ref=zg_bs_g_9056987011_d_sccl_27/140-7874686-8648731",
+      "current_rank": 27,
       "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
       "days_seen": 1,
-      "first_seen": "2026-12-10T21:27:35.562224Z",
+      "first_seen": "2026-12-11T22:29:24.661579Z",
       "keywords": [
-        "christmas",
-        "gamer",
-        "boys",
-        "video",
-        "game",
-        "santa",
-        "xmas"
+        "seuss",
+        "grinch",
+        "hugs",
+        "christmas"
       ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: christmas, gamer, boys, video, game, santa, xmas. Use clear fonts and simple iconography. Avoid trademarks."
+      "idea_prompt": "Create an original, text-forward T-shirt design around: seuss, grinch, hugs, christmas. Use clear fonts and simple iconography. Avoid trademarks."
     }
   ]
 }
