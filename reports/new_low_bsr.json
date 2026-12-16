@@ -1,70 +1,105 @@
 {
-  "generated_at": "2026-12-14T23:35:57.229614Z",
+  "generated_at": "2026-12-16T01:38:34.723620Z",
   "window_days": 7,
   "max_rank": 50,
   "new_only": true,
   "items": [
     {
-      "asin": "B0FVMM5N9S",
-      "title": "Marvel Super Heroes Doctor Doom Retro Vintage Comic Cover T-Shirt",
-      "link": "https://www.amazon.com/Marvel-Heroes-Doctor-Vintage-T-Shirt/dp/B0FVMM5N9S/ref=zg_bs_g_9056987011_d_sccl_25/139-5284719-5652105",
-      "current_rank": 25,
+      "asin": "B085ZQY3QV",
+      "title": "Funny Mens Sarcastic T Shirts with Funny Sayings and Cool Designs | Funny T Shirts, Graphic Shirts for Men, Cool Sarcastic Sh",
+      "link": "https://www.amazon.com/Sarcasm-Weather-Novelty-Sarcastic-Heather/dp/B085ZQY3QV/ref=zg_bs_g_9056987011_d_sccl_7/143-7560649-7668303",
+      "current_rank": 7,
       "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
       "days_seen": 1,
-      "first_seen": "2026-12-14T23:35:57.156834Z",
+      "first_seen": "2026-12-16T01:38:34.631715Z",
       "keywords": [
-        "marvel",
-        "super",
-        "heroes",
-        "doctor",
-        "doom",
-        "comic",
-        "cover"
+        "mens",
+        "sarcastic",
+        "shirts",
+        "sayings",
+        "designs"
       ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: marvel, super, heroes, doctor, doom, comic, cover. Use clear fonts and simple iconography. Avoid trademarks."
+      "idea_prompt": "Create an original, text-forward T-shirt design around: mens, sarcastic, shirts, sayings, designs. Use clear fonts and simple iconography. Avoid trademarks."
     },
     {
-      "asin": "B08CM9WW5P",
-      "title": "Hide and Seek Champion - Bigfoot Sasquatch Funny T Shirt | Funny T Shirts, Graphic Shirts for Men, Cool Camping Short Sleeve,",
-      "link": "https://www.amazon.com/Hide-Champion-Funny-Bigfoot-Graphic/dp/B08CM9WW5P/ref=zg_bs_g_9056987011_d_sccl_26/139-5284719-5652105",
+      "asin": "B08K861XCX",
+      "title": "That's a Horrible Idea What Time T-Shirt Funny Tee | Funny Sarcastic Graphic Tee for Men Women, Novelty Gift Shirt",
+      "link": "https://www.amazon.com/Horrible-T-Shirt-Sarcastic-Drinking-Heather/dp/B08K861XCX/ref=zg_bs_g_9056987011_d_sccl_8/143-7560649-7668303",
+      "current_rank": 8,
+      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
+      "days_seen": 1,
+      "first_seen": "2026-12-16T01:38:34.631715Z",
+      "keywords": [
+        "that's",
+        "horrible",
+        "idea",
+        "what",
+        "time",
+        "sarcastic",
+        "women",
+        "gift"
+      ],
+      "idea_prompt": "Create an original, text-forward T-shirt design around: that's, horrible, idea, what, time, sarcastic, women, gift. Use clear fonts and simple iconography. Avoid trademarks."
+    },
+    {
+      "asin": "B07PDNM5QV",
+      "title": "Feelin Good Tees Christmas Snowflake Novelty Xmas Graphic T-Shirt",
+      "link": "https://www.amazon.com/Naughty-Christmas-Festival-Tees-T-Shirts/dp/B07PDNM5QV/ref=zg_bs_g_9056987011_d_sccl_10/143-7560649-7668303",
+      "current_rank": 10,
+      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
+      "days_seen": 1,
+      "first_seen": "2026-12-16T01:38:34.631715Z",
+      "keywords": [
+        "feelin",
+        "good",
+        "tees",
+        "christmas",
+        "snowflake",
+        "xmas"
+      ],
+      "idea_prompt": "Create an original, text-forward T-shirt design around: feelin, good, tees, christmas, snowflake, xmas. Use clear fonts and simple iconography. Avoid trademarks."
+    },
+    {
+      "asin": "B0HHGCNQWC",
+      "title": "Weird Cringe Gen Z Brainrot Bootleg Alpha Meme Ugly Silly Shirts for Men | Ann Arbor Hilarious Graphic Tee, Teen Boy Birthday",
+      "link": "https://www.amazon.com/Bootleg-Ann-Arbor-Sarcastic-Motivational/dp/B0HHGCNQWC/ref=zg_bs_g_9056987011_d_sccl_22/143-7560649-7668303",
+      "current_rank": 22,
+      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
+      "days_seen": 1,
+      "first_seen": "2026-12-16T01:38:34.631715Z",
+      "keywords": [
+        "weird",
+        "cringe",
+        "gen",
+        "brainrot",
+        "bootleg",
+        "alpha",
+        "meme",
+        "ugly",
+        "silly",
+        "shirts",
+        "ann",
+        "arbor"
+      ],
+      "idea_prompt": "Create an original, text-forward T-shirt design around: weird, cringe, gen, brainrot, bootleg, alpha, meme, ugly, silly, shirts, ann, arbor. Use clear fonts and simple iconography. Avoid trademarks."
+    },
+    {
+      "asin": "B0973SSF8H",
+      "title": "Sarcastic Humor T Shirts - Attitude Funny Adult Humor Tees for Men | Funny T Shirts, Sarcastic Shirts for Men, Cool Short Sle",
+      "link": "https://www.amazon.com/People-Stupid-Obviously-Sarcastic-Heather/dp/B0973SSF8H/ref=zg_bs_g_9056987011_d_sccl_26/143-7560649-7668303",
       "current_rank": 26,
       "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
       "days_seen": 1,
-      "first_seen": "2026-12-14T23:35:57.156834Z",
+      "first_seen": "2026-12-16T01:38:34.631715Z",
       "keywords": [
-        "hide",
-        "seek",
-        "champion",
-        "bigfoot",
-        "sasquatch",
+        "sarcastic",
+        "humor",
         "shirts",
-        "camping"
+        "attitude",
+        "tees",
+        "sle"
       ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: hide, seek, champion, bigfoot, sasquatch, shirts, camping. Use clear fonts and simple iconography. Avoid trademarks."
-    },
-    {
-      "asin": "B0BZ5WRKFD",
-      "title": "Introvert Cat Animal Rescue Pet Lover Apparel Rock Paper Scissors Hand Game Cute Paw Funny Cat T-Shirt",
-      "link": "https://www.amazon.com/Introvert-Animal-Rescue-Lover-Apparel/dp/B0BZ5WRKFD/ref=zg_bs_g_9056987011_d_sccl_27/139-5284719-5652105",
-      "current_rank": 27,
-      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
-      "days_seen": 1,
-      "first_seen": "2026-12-14T23:35:57.156834Z",
-      "keywords": [
-        "introvert",
-        "cat",
-        "animal",
-        "rescue",
-        "pet",
-        "lover",
-        "rock",
-        "paper",
-        "scissors",
-        "hand",
-        "game",
-        "cute"
-      ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: introvert, cat, animal, rescue, pet, lover, rock, paper, scissors, hand, game, cute. Use clear fonts and simple iconography. Avoid trademarks."
+      "idea_prompt": "Create an original, text-forward T-shirt design around: sarcastic, humor, shirts, attitude, tees, sle. Use clear fonts and simple iconography. Avoid trademarks."
     }
   ]
 }
