@@ -1,17 +1,58 @@
 {
-  "generated_at": "2026-12-19T11:05:24.359682Z",
+  "generated_at": "2026-12-20T11:15:40.248196Z",
   "window_days": 7,
   "max_rank": 50,
   "new_only": true,
   "items": [
     {
-      "asin": "B09T3Z4FYS",
-      "title": "I Do It for the Hos - Santa Graphic Funny Christmas T Shirt for Men | Funny T Shirts, Christmas Shirts for Men, Cool Adult Hu",
-      "link": "https://www.amazon.com/Funny-Christmas-Sarcastic-Novelty-Black/dp/B09T3Z4FYS/ref=zg_bs_g_9056987011_d_sccl_5/141-0726148-4473802",
-      "current_rank": 5,
+      "asin": "B07JR4NDKS",
+      "title": "Grunt Style American 1776 Shirts for Men - Mens Graphic T-Shirts Small-4XL | Short Sleeve Patriotic Shirts for Men and Americ",
+      "link": "https://www.amazon.com/Grunt-Style-T-Shirt-Color-X-Large/dp/B07JR4NDKS/ref=zg_bs_g_9056987011_d_sccl_4/131-4227818-8599642",
+      "current_rank": 4,
       "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
       "days_seen": 1,
-      "first_seen": "2026-12-19T11:05:24.262312Z",
+      "first_seen": "2026-12-20T11:15:40.118749Z",
+      "keywords": [
+        "grunt",
+        "style",
+        "american",
+        "1776",
+        "shirts",
+        "mens",
+        "small",
+        "4xl",
+        "patriotic",
+        "americ"
+      ],
+      "idea_prompt": "Create an original, text-forward T-shirt design around: grunt, style, american, 1776, shirts, mens, small, 4xl, patriotic, americ. Use clear fonts and simple iconography. Avoid trademarks."
+    },
+    {
+      "asin": "B0CL94JLVV",
+      "title": "uideazone Mens 3D Funny Graphic T Shirt Novelty Short Sleeve Costume Tees | Lightweight Breathable Fabric, Funny Pattern, No",
+      "link": "https://www.amazon.com/Muscle-Printed-Summer-Sleeve-Shirts/dp/B0CL94JLVV/ref=zg_bs_g_9056987011_d_sccl_8/131-4227818-8599642",
+      "current_rank": 8,
+      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
+      "days_seen": 1,
+      "first_seen": "2026-12-20T11:15:40.118749Z",
+      "keywords": [
+        "uideazone",
+        "mens",
+        "costume",
+        "tees",
+        "breathable",
+        "fabric",
+        "pattern"
+      ],
+      "idea_prompt": "Create an original, text-forward T-shirt design around: uideazone, mens, costume, tees, breathable, fabric, pattern. Use clear fonts and simple iconography. Avoid trademarks."
+    },
+    {
+      "asin": "B07JNNBYSW",
+      "title": "I Do It for the Hos - Santa Graphic Funny Christmas T Shirt for Men | Funny T Shirts, Christmas Shirts for Men, Cool Adult Hu",
+      "link": "https://www.amazon.com/Do-Hos-Graphic-Christmas-Novelty/dp/B07JNNBYSW/ref=zg_bs_g_9056987011_d_sccl_10/131-4227818-8599642",
+      "current_rank": 10,
+      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
+      "days_seen": 1,
+      "first_seen": "2026-12-20T11:15:40.118749Z",
       "keywords": [
         "hos",
         "santa",
@@ -21,41 +62,111 @@
       "idea_prompt": "Create an original, text-forward T-shirt design around: hos, santa, christmas, shirts. Use clear fonts and simple iconography. Avoid trademarks."
     },
     {
-      "asin": "B0CCS28Y2H",
-      "title": "RAISEVERN Unisex Summer T-Shirts Fake Abs Short Sleeve Graphic Tees Shirt",
-      "link": "https://www.amazon.com/RAISEVERN-Muscle-T-Shirt-Graphic-Festival/dp/B0CCS28Y2H/ref=zg_bs_g_9056987011_d_sccl_18/141-0726148-4473802",
-      "current_rank": 18,
+      "asin": "B0GFBQBMXT",
+      "title": "Funny Grandpa Shirt for Men - You Can't Tell Me What to Do Granddaughter | For Father's Day from grandkids or grandson, papa",
+      "link": "https://www.amazon.com/Teeny-Fox-Grandpa-Grandfather-Indigo/dp/B0GFBQBMXT/ref=zg_bs_g_9056987011_d_sccl_17/131-4227818-8599642",
+      "current_rank": 17,
       "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
       "days_seen": 1,
-      "first_seen": "2026-12-19T11:05:24.262312Z",
+      "first_seen": "2026-12-20T11:15:40.118749Z",
       "keywords": [
-        "raisevern",
-        "unisex",
-        "summer",
-        "shirts",
-        "fake",
-        "abs",
-        "tees"
+        "grandpa",
+        "you",
+        "can't",
+        "tell",
+        "what",
+        "granddaughter",
+        "father's",
+        "day",
+        "from",
+        "grandkids",
+        "grandson",
+        "papa"
       ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: raisevern, unisex, summer, shirts, fake, abs, tees. Use clear fonts and simple iconography. Avoid trademarks."
+      "idea_prompt": "Create an original, text-forward T-shirt design around: grandpa, you, can't, tell, what, granddaughter, father's, day, from, grandkids, grandson, papa. Use clear fonts and simple iconography. Avoid trademarks."
     },
     {
-      "asin": "B00Y5X4YSC",
-      "title": "Men's Graphic Tees Novelty Sarcastic Humor Comedy Retro Very Funny T Shirts",
-      "link": "https://www.amazon.com/Sarcastic-T-Shirt-Graphics-Tees-T-Shirts/dp/B00Y5X4YSC/ref=zg_bs_g_9056987011_d_sccl_27/141-0726148-4473802",
+      "asin": "B0CMBLB3KY",
+      "title": "Just Another Sexy Bald Guy | Funny Dad Husband Grandpa Joke Dude Men Humor T-Shirt",
+      "link": "https://www.amazon.com/Majestic-Shaved-Husband-Grandpa-T-Shirt/dp/B0CMBLB3KY/ref=zg_bs_g_9056987011_d_sccl_21/131-4227818-8599642",
+      "current_rank": 21,
+      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
+      "days_seen": 1,
+      "first_seen": "2026-12-20T11:15:40.118749Z",
+      "keywords": [
+        "just",
+        "another",
+        "sexy",
+        "bald",
+        "guy",
+        "dad",
+        "husband",
+        "grandpa",
+        "joke",
+        "dude",
+        "humor"
+      ],
+      "idea_prompt": "Create an original, text-forward T-shirt design around: just, another, sexy, bald, guy, dad, husband, grandpa, joke, dude, humor. Use clear fonts and simple iconography. Avoid trademarks."
+    },
+    {
+      "asin": "B07WHFCTZW",
+      "title": "Naughty and Nice T Shirts - Party Xmas Santa Funny Christmas Tees for Men | Funny T Shirts, Christmas Shirts for Men, Cool Sa",
+      "link": "https://www.amazon.com/Under-Tree-Remind-Family-Gift/dp/B07WHFCTZW/ref=zg_bs_g_9056987011_d_sccl_22/131-4227818-8599642",
+      "current_rank": 22,
+      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
+      "days_seen": 1,
+      "first_seen": "2026-12-20T11:15:40.118749Z",
+      "keywords": [
+        "naughty",
+        "nice",
+        "shirts",
+        "party",
+        "xmas",
+        "santa",
+        "christmas",
+        "tees"
+      ],
+      "idea_prompt": "Create an original, text-forward T-shirt design around: naughty, nice, shirts, party, xmas, santa, christmas, tees. Use clear fonts and simple iconography. Avoid trademarks."
+    },
+    {
+      "asin": "B0H7VWQJ23",
+      "title": "Custom T-Shirts for Men Women, Personalized Shirt Design Your Own, Custom Cotton Tee Shirts with Front & Back Print",
+      "link": "https://www.amazon.com/Custom-T-Shirts-Personalized-Design-Cotton/dp/B0H7VWQJ23/ref=zg_bs_g_9056987011_d_sccl_27/131-4227818-8599642",
       "current_rank": 27,
       "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
       "days_seen": 1,
-      "first_seen": "2026-12-19T11:05:24.262312Z",
+      "first_seen": "2026-12-20T11:15:40.118749Z",
       "keywords": [
-        "tees",
-        "sarcastic",
-        "humor",
-        "comedy",
-        "very",
-        "shirts"
+        "custom",
+        "shirts",
+        "women",
+        "personalized",
+        "design",
+        "your",
+        "own",
+        "cotton",
+        "front",
+        "back",
+        "print"
       ],
-      "idea_prompt": "Create an original, text-forward T-shirt design around: tees, sarcastic, humor, comedy, very, shirts. Use clear fonts and simple iconography. Avoid trademarks."
+      "idea_prompt": "Create an original, text-forward T-shirt design around: custom, shirts, women, personalized, design, your, own, cotton, front, back, print. Use clear fonts and simple iconography. Avoid trademarks."
+    },
+    {
+      "asin": "B0BG6CGXKY",
+      "title": "Men's Funny I fix Stuff T-Shirt Mechanic Engineer Garage Tee Shirt",
+      "link": "https://www.amazon.com/T-Shirt-Mechanic-Engineer-Garage-X-Large/dp/B0BG6CGXKY/ref=zg_bs_g_9056987011_d_sccl_28/131-4227818-8599642",
+      "current_rank": 28,
+      "category_url": "https://www.amazon.com/Best-Sellers-Men%27s-Novelty-T-Shirts/zgbs/fashion/9056987011",
+      "days_seen": 1,
+      "first_seen": "2026-12-20T11:15:40.118749Z",
+      "keywords": [
+        "fix",
+        "stuff",
+        "mechanic",
+        "engineer",
+        "garage"
+      ],
+      "idea_prompt": "Create an original, text-forward T-shirt design around: fix, stuff, mechanic, engineer, garage. Use clear fonts and simple iconography. Avoid trademarks."
     }
   ]
 }
